@@ -6,7 +6,7 @@
     "@anthropic-ai/claude-code@2.1.215": true
   },
   "dependencies": {
-    "@anthropic-ai/claude-code": "2.1.215",
+    "@anthropic-ai/claude-code": "2.1.251",
     "@openai/codex": "0.144.6"
   }
 }
