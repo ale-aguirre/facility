@@ -39,7 +39,7 @@
     "@octokit/rest": "^22.0.1",
     "@octokit/webhooks": "^14.2.0",
     "@vercel/sandbox": "3.0.0",
-    "cron-parser": "4.9.0",
+    "cron-parser": "5.10.1",
     "dockerode": "^5.0.1",
     "dotenv": "^17.2.3",
     "drizzle-orm": "^0.45.1",
